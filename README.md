@@ -1,4 +1,4 @@
-# exp_4_characteristics_of_directional_coupler
+# Exp_4_characteristics_of_directional_coupler
 
 # Experiment 4 — Directional Coupler Characteristics
 
@@ -56,6 +56,11 @@ P3 = Port 3 Output (P1 is input)
 P4 = Port 3 Output (P2 is input) [P1 is matched termination]
 
 ---
+
+## Observation
+
+<img width="463" height="283" alt="image" src="https://github.com/user-attachments/assets/42039227-e082-44d7-9fa0-1dacfaf63d66" />
+
 ## Calculation
 
 Instertion Loss (dB) = P1-P2
@@ -66,11 +71,10 @@ Isolation (dB) = P1-P4
 
 Directivity (dB) = P3-P4
 
+<img width="396" height="432" alt="image" src="https://github.com/user-attachments/assets/c47c0a08-47b8-4487-a876-b4bcb0eaad49" />
+
+
 ---
-
-## Observation
-
-*(Include your own calculation relevant to the experiment.)*
 
 
 ## Precautions
@@ -82,5 +86,4 @@ Directivity (dB) = P3-P4
 ---
 
 ## Conclusion
-
-*(Write your own.)*
+The directional coupler was studied successfully, and its working principle was verified. The coupling, isolation, directivity, and transmission characteristics were observed. Thus, the directional coupler was found to be useful for sampling and measuring microwave power in transmission systems.
